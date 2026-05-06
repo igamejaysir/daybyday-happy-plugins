@@ -1,0 +1,9 @@
+.idea/
+node_modules/
+src/config.yaml
+.claude/
+docs/
+tests/
+src/admin/web/dist/
+src/admin/web/node_modules/
+.playwright-mcp/

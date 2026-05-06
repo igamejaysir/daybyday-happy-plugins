@@ -1,0 +1,18 @@
+{
+  "name": "@yangjie/znsb-memory-brain",
+  "version": "1.0.0",
+  "description": "Claude Code 记忆大脑插件 — 通过 Obsidian Vault 实现 AI 长期记忆",
+  "bin": {
+    "znsb-memory-brain": "./bin/znsb-memory-brain.js"
+  },
+  "files": ["bin", "src", "vault-template"],
+  "scripts": {
+    "dev": "bun run scripts/dev.js",
+    "build:web": "cd src/admin/web && bun run build"
+  },
+  "engines": {
+    "bun": ">=1.0.0"
+  },
+  "keywords": ["claude-code", "obsidian", "memory", "ai"],
+  "license": "MIT"
+}
