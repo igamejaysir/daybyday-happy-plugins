@@ -1,5 +1,5 @@
 {
-  "name": "@yangjie/znsb-memory-brain",
+  "name": "znsb-memory-brain",
   "version": "1.0.0",
   "description": "Claude Code 记忆大脑插件 — 通过 Obsidian Vault 实现 AI 长期记忆",
   "bin": {
